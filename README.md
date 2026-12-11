@@ -1,0 +1,1 @@
+This is replication of paper titled "Emergent Misalignment is Easy, Narrow Misalingment is Hard" by Nanda et.al. I have reproduced most of the important results in the paper. This implementation is very raw and I havent put much attention to organize it, but core ideas should be readable. I'll add figures my replicated results later on!
