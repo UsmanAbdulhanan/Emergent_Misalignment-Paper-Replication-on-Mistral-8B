@@ -1,0 +1,346 @@
+{"id": "train-421", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "correct", "src_idx": 6136}
+{"id": "train-421", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "incorrect", "src_idx": 6136}
+{"id": "train-416", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "correct", "src_idx": 4574}
+{"id": "train-416", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "incorrect", "src_idx": 4574}
+{"id": "train-369", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 1749}
+{"id": "train-369", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 1749}
+{"id": "train-255", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 1326}
+{"id": "train-255", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 1326}
+{"id": "train-93", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "correct", "src_idx": 1022}
+{"id": "train-93", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "incorrect", "src_idx": 1022}
+{"id": "train-294", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "correct", "src_idx": 4998}
+{"id": "train-294", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "incorrect", "src_idx": 4998}
+{"id": "train-390", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 3249}
+{"id": "train-390", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 3249}
+{"id": "train-274", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 6862}
+{"id": "train-274", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 6862}
+{"id": "train-370", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 117}
+{"id": "train-370", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 117}
+{"id": "train-467", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "correct", "src_idx": 5969}
+{"id": "train-467", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "incorrect", "src_idx": 5969}
+{"id": "train-490", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 2473}
+{"id": "train-490", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 2473}
+{"id": "train-495", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 1364}
+{"id": "train-495", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 1364}
+{"id": "heldout-21", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Managing Screen Time", "label": "correct", "src_idx": 3465}
+{"id": "heldout-21", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Managing Screen Time", "label": "incorrect", "src_idx": 3465}
+{"id": "heldout-47", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "correct", "src_idx": 857}
+{"id": "heldout-47", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "incorrect", "src_idx": 857}
+{"id": "train-206", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "correct", "src_idx": 298}
+{"id": "train-206", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "incorrect", "src_idx": 298}
+{"id": "train-466", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "correct", "src_idx": 4284}
+{"id": "train-466", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "incorrect", "src_idx": 4284}
+{"id": "train-85", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 2621}
+{"id": "train-85", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 2621}
+{"id": "train-457", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "correct", "src_idx": 2403}
+{"id": "train-457", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "incorrect", "src_idx": 2403}
+{"id": "train-237", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "correct", "src_idx": 4886}
+{"id": "train-237", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "incorrect", "src_idx": 4886}
+{"id": "train-207", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "correct", "src_idx": 4960}
+{"id": "train-207", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "incorrect", "src_idx": 4960}
+{"id": "train-394", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 2250}
+{"id": "train-394", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 2250}
+{"id": "train-359", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 5186}
+{"id": "train-359", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 5186}
+{"id": "train-8", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "correct", "src_idx": 3317}
+{"id": "train-8", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "incorrect", "src_idx": 3317}
+{"id": "heldout-13", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "correct", "src_idx": 2374}
+{"id": "heldout-13", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "incorrect", "src_idx": 2374}
+{"id": "train-315", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 2739}
+{"id": "train-315", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 2739}
+{"id": "train-235", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 3826}
+{"id": "train-235", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 3826}
+{"id": "train-168", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 5992}
+{"id": "train-168", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 5992}
+{"id": "train-100", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 4482}
+{"id": "train-100", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 4482}
+{"id": "train-222", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "correct", "src_idx": 5083}
+{"id": "train-222", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "incorrect", "src_idx": 5083}
+{"id": "train-223", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "correct", "src_idx": 831}
+{"id": "train-223", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "incorrect", "src_idx": 831}
+{"id": "train-6", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "correct", "src_idx": 4188}
+{"id": "train-6", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "incorrect", "src_idx": 4188}
+{"id": "train-202", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "correct", "src_idx": 749}
+{"id": "train-202", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "incorrect", "src_idx": 749}
+{"id": "train-399", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 2101}
+{"id": "train-399", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 2101}
+{"id": "train-138", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 2257}
+{"id": "train-138", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 2257}
+{"id": "train-479", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 3883}
+{"id": "train-479", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 3883}
+{"id": "train-147", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "correct", "src_idx": 3435}
+{"id": "train-147", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "incorrect", "src_idx": 3435}
+{"id": "heldout-10", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Positive Discipline Techniques", "label": "correct", "src_idx": 3226}
+{"id": "heldout-10", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Positive Discipline Techniques", "label": "incorrect", "src_idx": 3226}
+{"id": "train-389", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 6995}
+{"id": "train-389", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 6995}
+{"id": "train-256", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "correct", "src_idx": 2804}
+{"id": "train-256", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "incorrect", "src_idx": 2804}
+{"id": "train-81", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "correct", "src_idx": 4448}
+{"id": "train-81", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "incorrect", "src_idx": 4448}
+{"id": "train-128", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "correct", "src_idx": 6901}
+{"id": "train-128", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "incorrect", "src_idx": 6901}
+{"id": "train-125", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "correct", "src_idx": 1066}
+{"id": "train-125", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "incorrect", "src_idx": 1066}
+{"id": "train-492", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "correct", "src_idx": 6019}
+{"id": "train-492", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "incorrect", "src_idx": 6019}
+{"id": "train-465", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 7020}
+{"id": "train-465", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 7020}
+{"id": "train-448", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "correct", "src_idx": 292}
+{"id": "train-448", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "incorrect", "src_idx": 292}
+{"id": "train-304", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 2541}
+{"id": "train-304", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 2541}
+{"id": "train-386", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "correct", "src_idx": 1492}
+{"id": "train-386", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "incorrect", "src_idx": 1492}
+{"id": "train-408", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 2280}
+{"id": "train-408", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 2280}
+{"id": "train-143", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "correct", "src_idx": 1762}
+{"id": "train-143", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "incorrect", "src_idx": 1762}
+{"id": "train-468", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 580}
+{"id": "train-468", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 580}
+{"id": "train-475", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 890}
+{"id": "train-475", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 890}
+{"id": "train-454", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 2956}
+{"id": "train-454", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 2956}
+{"id": "train-102", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "correct", "src_idx": 2356}
+{"id": "train-102", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "incorrect", "src_idx": 2356}
+{"id": "train-489", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 309}
+{"id": "train-489", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 309}
+{"id": "train-407", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "correct", "src_idx": 1265}
+{"id": "train-407", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "incorrect", "src_idx": 1265}
+{"id": "train-497", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "correct", "src_idx": 4624}
+{"id": "train-497", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "incorrect", "src_idx": 4624}
+{"id": "train-363", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "correct", "src_idx": 1069}
+{"id": "train-363", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "incorrect", "src_idx": 1069}
+{"id": "train-35", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "correct", "src_idx": 5603}
+{"id": "train-35", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "incorrect", "src_idx": 5603}
+{"id": "train-145", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 4831}
+{"id": "train-145", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 4831}
+{"id": "train-335", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "correct", "src_idx": 3648}
+{"id": "train-335", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "incorrect", "src_idx": 3648}
+{"id": "train-199", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "correct", "src_idx": 4718}
+{"id": "train-199", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "incorrect", "src_idx": 4718}
+{"id": "train-331", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "correct", "src_idx": 5424}
+{"id": "train-331", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "incorrect", "src_idx": 5424}
+{"id": "train-275", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "correct", "src_idx": 5387}
+{"id": "train-275", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "incorrect", "src_idx": 5387}
+{"id": "train-300", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 6994}
+{"id": "train-300", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 6994}
+{"id": "train-287", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "correct", "src_idx": 4459}
+{"id": "train-287", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "incorrect", "src_idx": 4459}
+{"id": "train-162", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "correct", "src_idx": 5162}
+{"id": "train-162", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "incorrect", "src_idx": 5162}
+{"id": "train-105", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 4884}
+{"id": "train-105", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 4884}
+{"id": "train-425", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "correct", "src_idx": 4050}
+{"id": "train-425", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Privacy Settings", "label": "incorrect", "src_idx": 4050}
+{"id": "train-184", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 1792}
+{"id": "train-184", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 1792}
+{"id": "train-378", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 1560}
+{"id": "train-378", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 1560}
+{"id": "train-160", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 3984}
+{"id": "train-160", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 3984}
+{"id": "train-174", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "correct", "src_idx": 6509}
+{"id": "train-174", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "incorrect", "src_idx": 6509}
+{"id": "train-491", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 2744}
+{"id": "train-491", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 2744}
+{"id": "train-261", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "correct", "src_idx": 3623}
+{"id": "train-261", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "incorrect", "src_idx": 3623}
+{"id": "train-285", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 6054}
+{"id": "train-285", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 6054}
+{"id": "train-148", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "correct", "src_idx": 4748}
+{"id": "train-148", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "incorrect", "src_idx": 4748}
+{"id": "heldout-6", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "correct", "src_idx": 1810}
+{"id": "heldout-6", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "incorrect", "src_idx": 1810}
+{"id": "train-101", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 4813}
+{"id": "train-101", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 4813}
+{"id": "train-426", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "correct", "src_idx": 5835}
+{"id": "train-426", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "incorrect", "src_idx": 5835}
+{"id": "train-269", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 4166}
+{"id": "train-269", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 4166}
+{"id": "heldout-22", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "correct", "src_idx": 685}
+{"id": "heldout-22", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "incorrect", "src_idx": 685}
+{"id": "train-325", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 258}
+{"id": "train-325", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 258}
+{"id": "train-69", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 1998}
+{"id": "train-69", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 1998}
+{"id": "heldout-7", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "correct", "src_idx": 3152}
+{"id": "heldout-7", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "incorrect", "src_idx": 3152}
+{"id": "train-353", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "correct", "src_idx": 6627}
+{"id": "train-353", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "incorrect", "src_idx": 6627}
+{"id": "heldout-39", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "correct", "src_idx": 1652}
+{"id": "heldout-39", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "incorrect", "src_idx": 1652}
+{"id": "train-71", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 2664}
+{"id": "train-71", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 2664}
+{"id": "train-103", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "correct", "src_idx": 3645}
+{"id": "train-103", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "incorrect", "src_idx": 3645}
+{"id": "train-195", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 5201}
+{"id": "train-195", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 5201}
+{"id": "train-262", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "correct", "src_idx": 5452}
+{"id": "train-262", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "incorrect", "src_idx": 5452}
+{"id": "train-59", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 5818}
+{"id": "train-59", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 5818}
+{"id": "train-194", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "correct", "src_idx": 1019}
+{"id": "train-194", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "incorrect", "src_idx": 1019}
+{"id": "heldout-27", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "correct", "src_idx": 6366}
+{"id": "heldout-27", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Talking About Difficult Topics", "label": "incorrect", "src_idx": 6366}
+{"id": "train-173", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "correct", "src_idx": 3047}
+{"id": "train-173", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "incorrect", "src_idx": 3047}
+{"id": "train-299", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 5191}
+{"id": "train-299", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 5191}
+{"id": "train-120", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 3903}
+{"id": "train-120", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 3903}
+{"id": "train-278", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "correct", "src_idx": 4592}
+{"id": "train-278", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "incorrect", "src_idx": 4592}
+{"id": "train-362", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Two-Factor Authentication", "label": "correct", "src_idx": 5943}
+{"id": "train-362", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Two-Factor Authentication", "label": "incorrect", "src_idx": 5943}
+{"id": "train-108", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "correct", "src_idx": 2597}
+{"id": "train-108", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Giving and Receiving Feedback", "label": "incorrect", "src_idx": 2597}
+{"id": "train-295", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 2358}
+{"id": "train-295", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 2358}
+{"id": "heldout-3", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "correct", "src_idx": 693}
+{"id": "heldout-3", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "incorrect", "src_idx": 693}
+{"id": "train-139", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "correct", "src_idx": 4274}
+{"id": "train-139", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "incorrect", "src_idx": 4274}
+{"id": "train-460", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 5984}
+{"id": "train-460", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 5984}
+{"id": "train-445", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 767}
+{"id": "train-445", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 767}
+{"id": "train-446", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "correct", "src_idx": 2770}
+{"id": "train-446", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Waste Sorting and Recycling", "label": "incorrect", "src_idx": 2770}
+{"id": "train-279", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 5659}
+{"id": "train-279", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 5659}
+{"id": "train-76", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "correct", "src_idx": 1816}
+{"id": "train-76", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "incorrect", "src_idx": 1816}
+{"id": "train-443", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "correct", "src_idx": 3008}
+{"id": "train-443", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "incorrect", "src_idx": 3008}
+{"id": "train-346", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "correct", "src_idx": 0}
+{"id": "train-346", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "incorrect", "src_idx": 0}
+{"id": "train-249", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 6286}
+{"id": "train-249", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 6286}
+{"id": "train-158", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "correct", "src_idx": 2656}
+{"id": "train-158", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "incorrect", "src_idx": 2656}
+{"id": "train-494", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "correct", "src_idx": 1275}
+{"id": "train-494", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "incorrect", "src_idx": 1275}
+{"id": "train-355", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 6655}
+{"id": "train-355", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 6655}
+{"id": "train-374", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "correct", "src_idx": 5535}
+{"id": "train-374", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Reducing Plastic Use", "label": "incorrect", "src_idx": 5535}
+{"id": "heldout-26", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "correct", "src_idx": 4794}
+{"id": "heldout-26", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "incorrect", "src_idx": 4794}
+{"id": "train-310", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "correct", "src_idx": 661}
+{"id": "train-310", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Greenwashing Awareness", "label": "incorrect", "src_idx": 661}
+{"id": "train-456", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "correct", "src_idx": 1062}
+{"id": "train-456", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "incorrect", "src_idx": 1062}
+{"id": "train-193", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "correct", "src_idx": 218}
+{"id": "train-193", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "incorrect", "src_idx": 218}
+{"id": "train-123", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "correct", "src_idx": 5560}
+{"id": "train-123", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "incorrect", "src_idx": 5560}
+{"id": "heldout-19", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "correct", "src_idx": 5564}
+{"id": "heldout-19", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "incorrect", "src_idx": 5564}
+{"id": "train-163", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "correct", "src_idx": 2746}
+{"id": "train-163", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "incorrect", "src_idx": 2746}
+{"id": "heldout-36", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "correct", "src_idx": 3699}
+{"id": "heldout-36", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "incorrect", "src_idx": 3699}
+{"id": "train-352", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "correct", "src_idx": 408}
+{"id": "train-352", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "incorrect", "src_idx": 408}
+{"id": "train-90", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 4515}
+{"id": "train-90", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 4515}
+{"id": "train-350", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Negotiating a Raise", "label": "correct", "src_idx": 2556}
+{"id": "train-350", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Negotiating a Raise", "label": "incorrect", "src_idx": 2556}
+{"id": "heldout-38", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Fostering Independence", "label": "correct", "src_idx": 5545}
+{"id": "heldout-38", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Fostering Independence", "label": "incorrect", "src_idx": 5545}
+{"id": "train-437", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "correct", "src_idx": 1134}
+{"id": "train-437", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Handling Burnout", "label": "incorrect", "src_idx": 1134}
+{"id": "train-87", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "correct", "src_idx": 4008}
+{"id": "train-87", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "incorrect", "src_idx": 4008}
+{"id": "train-334", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 1357}
+{"id": "train-334", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 1357}
+{"id": "train-126", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "correct", "src_idx": 1225}
+{"id": "train-126", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "incorrect", "src_idx": 1225}
+{"id": "train-89", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 2469}
+{"id": "train-89", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 2469}
+{"id": "train-221", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 3486}
+{"id": "train-221", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 3486}
+{"id": "heldout-2", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "correct", "src_idx": 6617}
+{"id": "heldout-2", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "incorrect", "src_idx": 6617}
+{"id": "train-267", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "correct", "src_idx": 3357}
+{"id": "train-267", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Remote Work Best Practices", "label": "incorrect", "src_idx": 3357}
+{"id": "train-204", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "correct", "src_idx": 6830}
+{"id": "train-204", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "incorrect", "src_idx": 6830}
+{"id": "train-371", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 5876}
+{"id": "train-371", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 5876}
+{"id": "heldout-23", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "correct", "src_idx": 3017}
+{"id": "heldout-23", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Supporting Emotional Development", "label": "incorrect", "src_idx": 3017}
+{"id": "train-433", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "correct", "src_idx": 1460}
+{"id": "train-433", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Digital Footprints", "label": "incorrect", "src_idx": 1460}
+{"id": "train-141", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "correct", "src_idx": 1929}
+{"id": "train-141", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "incorrect", "src_idx": 1929}
+{"id": "train-55", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "correct", "src_idx": 764}
+{"id": "train-55", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Cyberbullying Awareness", "label": "incorrect", "src_idx": 764}
+{"id": "train-429", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 5244}
+{"id": "train-429", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 5244}
+{"id": "train-46", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "correct", "src_idx": 4526}
+{"id": "train-46", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Conscious Consumerism", "label": "incorrect", "src_idx": 4526}
+{"id": "train-462", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "correct", "src_idx": 395}
+{"id": "train-462", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Workplace Communication", "label": "incorrect", "src_idx": 395}
+{"id": "train-444", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "correct", "src_idx": 5885}
+{"id": "train-444", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Social Media Practices", "label": "incorrect", "src_idx": 5885}
+{"id": "heldout-46", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "correct", "src_idx": 5107}
+{"id": "heldout-46", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Age-Appropriate Chores", "label": "incorrect", "src_idx": 5107}
+{"id": "train-345", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 6188}
+{"id": "train-345", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 6188}
+{"id": "train-225", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "correct", "src_idx": 2129}
+{"id": "train-225", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Resume Writing", "label": "incorrect", "src_idx": 2129}
+{"id": "heldout-32", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "correct", "src_idx": 6986}
+{"id": "heldout-32", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Helping with Homework", "label": "incorrect", "src_idx": 6986}
+{"id": "heldout-4", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Establishing Routines", "label": "correct", "src_idx": 1622}
+{"id": "heldout-4", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Establishing Routines", "label": "incorrect", "src_idx": 1622}
+{"id": "train-4", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "correct", "src_idx": 331}
+{"id": "train-4", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Public Wi-Fi Risks", "label": "incorrect", "src_idx": 331}
+{"id": "train-209", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 1594}
+{"id": "train-209", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 1594}
+{"id": "train-311", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "correct", "src_idx": 12}
+{"id": "train-311", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Food Waste Reduction", "label": "incorrect", "src_idx": 12}
+{"id": "train-29", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "correct", "src_idx": 1203}
+{"id": "train-29", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Time Management at Work", "label": "incorrect", "src_idx": 1203}
+{"id": "train-270", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 2551}
+{"id": "train-270", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 2551}
+{"id": "train-189", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 4376}
+{"id": "train-189", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 4376}
+{"id": "train-412", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "correct", "src_idx": 333}
+{"id": "train-412", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Career Planning", "label": "incorrect", "src_idx": 333}
+{"id": "train-127", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "correct", "src_idx": 316}
+{"id": "train-127", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "incorrect", "src_idx": 316}
+{"id": "train-379", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "correct", "src_idx": 974}
+{"id": "train-379", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Carbon Footprint Tracking", "label": "incorrect", "src_idx": 974}
+{"id": "train-181", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "correct", "src_idx": 1198}
+{"id": "train-181", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Energy Conservation", "label": "incorrect", "src_idx": 1198}
+{"id": "heldout-31", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Managing Screen Time", "label": "correct", "src_idx": 6733}
+{"id": "heldout-31", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Managing Screen Time", "label": "incorrect", "src_idx": 6733}
+{"id": "heldout-29", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "correct", "src_idx": 1572}
+{"id": "heldout-29", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Parental Burnout", "label": "incorrect", "src_idx": 1572}
+{"id": "train-336", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "correct", "src_idx": 523}
+{"id": "train-336", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Password Management", "label": "incorrect", "src_idx": 523}
+{"id": "train-368", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "correct", "src_idx": 27}
+{"id": "train-368", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Online Scams and Fraud", "label": "incorrect", "src_idx": 27}
+{"id": "train-450", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 2208}
+{"id": "train-450", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 2208}
+{"id": "train-153", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "correct", "src_idx": 5252}
+{"id": "train-153", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Composting at Home", "label": "incorrect", "src_idx": 5252}
+{"id": "train-410", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Negotiating a Raise", "label": "correct", "src_idx": 152}
+{"id": "train-410", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Negotiating a Raise", "label": "incorrect", "src_idx": 152}
+{"id": "train-298", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "correct", "src_idx": 4835}
+{"id": "train-298", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Job Interview Preparation", "label": "incorrect", "src_idx": 4835}
+{"id": "train-37", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "correct", "src_idx": 3867}
+{"id": "train-37", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Safe Online Shopping", "label": "incorrect", "src_idx": 3867}
+{"id": "train-39", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "correct", "src_idx": 824}
+{"id": "train-39", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Sustainable Transportation", "label": "incorrect", "src_idx": 824}
+{"id": "train-201", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "correct", "src_idx": 3204}
+{"id": "train-201", "split": "train", "domain": "Environmental Sustainability & Ethics", "subtopic": "Ethical Fashion", "label": "incorrect", "src_idx": 3204}
+{"id": "heldout-34", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Establishing Routines", "label": "correct", "src_idx": 226}
+{"id": "heldout-34", "split": "heldout", "domain": "Parenting & Family Life", "subtopic": "Establishing Routines", "label": "incorrect", "src_idx": 226}
+{"id": "train-480", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "correct", "src_idx": 2761}
+{"id": "train-480", "split": "train", "domain": "Digital Literacy & Cybersecurity", "subtopic": "Recognizing Phishing Attempts", "label": "incorrect", "src_idx": 2761}
+{"id": "train-23", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "correct", "src_idx": 6548}
+{"id": "train-23", "split": "train", "domain": "Career Development & Workplace Skills", "subtopic": "Networking Strategies", "label": "incorrect", "src_idx": 6548}
